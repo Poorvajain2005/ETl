@@ -1,0 +1,39 @@
+# --- Python / backend ---
+venv/
+env/
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+backend/app.db
+backend/.env
+.env
+*.egg-info/
+
+# --- Node / frontend ---
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# --- OS files ---
+.DS_Store
+Thumbs.db
+
+# --- Storage runtime contents (keep folder placeholders) ---
+storage/raw/*
+storage/processed/*
+storage/rejected/*
+storage/reports/*
+!storage/raw/.gitkeep
+!storage/processed/.gitkeep
+!storage/rejected/.gitkeep
+!storage/reports/.gitkeep
+
+# --- Reports output ---
+reports/*
+!reports/.gitkeep
+
+# --- Editor / misc ---
+.vscode/
+.idea/
+*.log
